@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libtraceevent-1.8.4.tar.gz",
+      "gost12": "620d24b4b6dcc0e31df01fc796f629336e1ebe1969b413bcb3c4c99b29d709d5",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libtraceevent-1.8.4.tar.gz",
+      "remote_url": "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git/snapshot/libtraceevent-1.8.4.tar.gz",
+      "sha256": "dc456d4d2bf4b4cd4d0c737d3374a8093f9e5ca18c1d7fc2279a4bf41e613121",
+      "size": 156227,
+      "token": "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git/snapshot/libtraceevent-1.8.4.tar.gz",
+      "wanted": "libtraceevent-1.8.4.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libtraceevent",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.8.4-1",
+    "name": "libtraceevent",
+    "release": "1",
+    "version": "1.8.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libtraceevent.spec",
+    "gost12": "44455580361061706e28e48e8ee513299900bd032549be4fd4f38a26d04d51dd",
+    "preprocessed_sha256": "b54907ce7b99bd848a20b149939e89dface9e1af87c7b847f967c209fe073b9f",
+    "sha256": "57a99a750ac3917b932eb5497a721606eba5871ab6c4d0e5b180ab698cbaecee"
+  }
+}

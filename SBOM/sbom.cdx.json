@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-only"
+          }
+        }
+      ],
+      "name": "libtraceevent",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libtraceevent"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.8.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "57a99a750ac3917b932eb5497a721606eba5871ab6c4d0e5b180ab698cbaecee"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b0ade483a8dff7f063085ea0f84e41bd75c31def02466348aede8b11323175ec"
+        }
+      ],
+      "purl": "pkg:rpm/libtraceevent@1.8.4-1",
+      "type": "library",
+      "version": "1.8.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dc456d4d2bf4b4cd4d0c737d3374a8093f9e5ca18c1d7fc2279a4bf41e613121"
+        }
+      ],
+      "name": "libtraceevent-1.8.4.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git/snapshot/libtraceevent-1.8.4.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libtraceevent-1.8.4.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-only"
+          }
+        }
+      ],
+      "name": "libtraceevent",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libtraceevent"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.8.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "57a99a750ac3917b932eb5497a721606eba5871ab6c4d0e5b180ab698cbaecee"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b0ade483a8dff7f063085ea0f84e41bd75c31def02466348aede8b11323175ec"
+        }
+      ],
+      "purl": "pkg:rpm/libtraceevent@1.8.4-1",
+      "type": "library",
+      "version": "1.8.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

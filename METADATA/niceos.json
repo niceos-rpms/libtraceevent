@@ -1,0 +1,97 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libtraceevent:libtraceevent:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Conflicts": [
+      "linux-tools < 4.19.138-4"
+    ],
+    "Requires": [
+      "libtraceevent = 1.8.4-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libtraceevent@1.8.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b0ade483a8dff7f063085ea0f84e41bd75c31def02466348aede8b11323175ec",
+  "metadata_format": 2,
+  "package_dir": "libtraceevent",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libtraceevent.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libtraceevent-1.8.4.tar.gz",
+        "gost12": "620d24b4b6dcc0e31df01fc796f629336e1ebe1969b413bcb3c4c99b29d709d5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libtraceevent-1.8.4.tar.gz",
+        "remote_url": "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git/snapshot/libtraceevent-1.8.4.tar.gz",
+        "sha256": "dc456d4d2bf4b4cd4d0c737d3374a8093f9e5ca18c1d7fc2279a4bf41e613121",
+        "size": 156227,
+        "token": "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git/snapshot/libtraceevent-1.8.4.tar.gz",
+        "wanted": "libtraceevent-1.8.4.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.8.4-1",
+    "gost12": "44455580361061706e28e48e8ee513299900bd032549be4fd4f38a26d04d51dd",
+    "license": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-only",
+    "name_tag": "libtraceevent",
+    "preprocessed_sha256": "b54907ce7b99bd848a20b149939e89dface9e1af87c7b847f967c209fe073b9f",
+    "release": "1",
+    "sha256": "57a99a750ac3917b932eb5497a721606eba5871ab6c4d0e5b180ab698cbaecee",
+    "summary": "Linux kernel trace event library",
+    "url": "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git",
+    "version": "1.8.4"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "git.kernel.org"
+    ]
+  }
+}
